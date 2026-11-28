@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rakshitha Patil 👋
 
-<!--
-**rakshithapatil-builds/rakshithapatil-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Final Year CSE Student | Bengaluru | Looking for Cloud / DevOps Internship - Jan 2026**
 
-Here are some ideas to get you started:
+I learn by doing labs, not just theory.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Do
+- 🐧 Linux System Administration - Users, Permissions, Disk, Monitoring
+- 🪟 Windows Server - Active Directory, DNS, DHCP
+- ☁️ AWS - EC2, S3, IAM, VPC
+- 🌐 Networking - IP, DHCP, NAT, DNS, RAID
+- 🐳 Docker & Github Actions - Basic CI/CD
+
+### My Projects
+- 🍲 **FoodBridge** - Food rescue platform for Swiggy Hackathon. Connects donors to shelters.
+- 🐧 **Linux + AWS Labs** - Users, Permissions, Disk Monitoring, Networking, WSL, NAT, DHCP
+- 💻 **Windows Server Lab** - AD + DNS on AWS EC2, Hyper-V VMs
+- 📊 **Olist E-commerce Analysis** - Python, SQL, Power BI
+
+### Connect With Me
+- GitHub: github.com/rakshithapatil-builds
+- LinkedIn: linkedin.com/in/rakshitha-patil
+- Location: Bengaluru, India
+
+### Currently Learning
+- AWS Cloud + Terraform
+- Applying for Jan 2026 Internships
